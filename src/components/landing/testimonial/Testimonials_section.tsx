@@ -7,8 +7,8 @@ function Testimonials_section() {
     <section className="py-20 px-6 sm:px-8">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <h2 className="text-4xl lg:text-6xl font-bold text-gray-900 mb-6">What Our Students Say</h2>
-            <p className="text-lg lg:text-xl text-gray-600">Join thousands of satisfied learners who have transformed their careers</p>
+            <h2 className="text-4xl lg:text-6xl font-bold  mb-6">What Our <span className='text-primary'>Students</span>  Say</h2>
+            <p className="text-lg lg:text-xl ">Join thousands of satisfied learners who have transformed their careers</p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">

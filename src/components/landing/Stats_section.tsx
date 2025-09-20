@@ -15,7 +15,7 @@ function Stats_section() {
                 <div className="text-3xl lg:text-4xl font-bold text-primary mb-2">
                   {stat.value}
                 </div>
-                <div className="text-gray-600 font-medium">{stat.label}</div>
+                <div className=" font-medium">{stat.label}</div>
               </div>
             ))}
           </div>

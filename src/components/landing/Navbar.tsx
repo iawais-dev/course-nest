@@ -16,7 +16,7 @@ function Navbar() {
 
   return (
      <nav className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-        scrollY > 50 ? 'bg-white/90 backdrop-blur-lg shadow-lg' : 'bg-transparent'
+        scrollY > 50 ? ' backdrop-blur-lg shadow-lg' : 'bg-transparent'
       }`}>
         <div className="max-w-7xl mx-auto px-6 sm:px-8">
           <div className="flex items-center justify-between h-20">
@@ -30,10 +30,10 @@ function Navbar() {
             </div>
             
             <div className="hidden md:flex items-center space-x-8">
-              <a href="#" className="text-gray-700 hover:text-primary font-medium">Courses</a>
-              <a href="#" className="text-gray-700 hover:text-primary font-medium">Features</a>
-              <a href="#" className="text-gray-700 hover:text-primary font-medium">Pricing</a>
-              <a href="#" className="text-gray-700 hover:text-primary font-medium">About</a>
+              <a href="#" className=" hover:text-primary font-medium">Courses</a>
+              <a href="#" className=" hover:text-primary font-medium">Features</a>
+              <a href="#" className=" hover:text-primary font-medium">Pricing</a>
+              <a href="#" className=" hover:text-primary font-medium">About</a>
               <button className="bg-primary text-white px-6 py-2 rounded-lg hover:shadow-lg transform hover:-translate-y-0.5 transition-all duration-200">
                 Sign In
               </button>

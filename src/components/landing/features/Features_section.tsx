@@ -8,10 +8,10 @@ function Features_section() {
       <section className="py-20 px-6 sm:px-8">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <h2 className="text-4xl lg:text-6xl font-bold text-gray-900 mb-6">
+            <h2 className="text-4xl lg:text-6xl font-bold  mb-6">
               Why Choose <span className="text-primary">{LMS_NAME}</span>
             </h2>
-            <p className="text-lg lg:text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-lg lg:text-xl  max-w-3xl mx-auto">
               Experience the future of learning with our cutting-edge platform designed for modern education
             </p>
           </div>

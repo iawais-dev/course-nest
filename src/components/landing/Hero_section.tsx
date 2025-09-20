@@ -8,14 +8,14 @@ const Hero_section = () => {
         <div className="max-w-7xl  mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 mt-10 lg:mt-0  items-center">
             <div className="text-center lg:text-left">          
-              <h1 className="text-4xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+              <h1 className="text-4xl lg:text-6xl font-bold  mb-6 leading-tight">
                 Transform Your
                 <span className="text-primary  block">
                   Learning Journey
                 </span>
               </h1>
               
-              <p className="text-lg lg:text-xl text-gray-600 mb-8 leading-relaxed">
+              <p className="text-lg lg:text-xl  mb-8 leading-relaxed">
                 Unlock your potential with our comprehensive learning management <br /> system. 
                 Access thousands of courses, track progress, and achieve <br /> your goals with personalized learning paths.
               </p>
@@ -25,7 +25,7 @@ const Hero_section = () => {
                   Get Started Free
                   <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
                 </button>
-                <button className="group bg-white text-gray-700 px-8 py-4 rounded-xl border-2 border-gray-200 hover:border-blue-300 hover:shadow-lg transition-all duration-300 flex items-center justify-center">
+                <button className="group  px-8 py-4 rounded-xl border-2 border-gray-200 hover:border-blue-300 hover:shadow-lg transition-all duration-300 flex items-center justify-center">
                   <Play className="w-5 h-5 mr-2 group-hover:scale-110 transition-transform" />
                   Watch Demo
                 </button>
@@ -34,19 +34,19 @@ const Hero_section = () => {
               <div className="flex items-center justify-center lg:justify-start mt-8 space-x-6">
                 <div className="flex items-center">
                   <CheckCircle className="w-5 h-5 text-green-500 mr-2" />
-                  <span className="text-gray-600">Free 14-day trial</span>
+                  <span className="">Free 14-day trial</span>
                 </div>
                 <div className="flex items-center">
                   <CheckCircle className="w-5 h-5 text-green-500 mr-2" />
-                  <span className="text-gray-600">No credit card required</span>
+                  <span className="">No credit card required</span>
                 </div>
               </div>
             </div>
             
             <div className="relative">
-              <div className="relative z-10 bg-white rounded-3xl shadow-2xl p-8 transform rotate-3 hover:rotate-0 transition-transform duration-500">
+              <div className="relative z-10 bg-background rounded-3xl shadow-2xl p-8 transform rotate-3 hover:rotate-0 transition-transform duration-500">
                 <div className="aspect-video bg-gradient-to-br from-blue-100 to-purple-100 rounded-2xl mb-6 flex items-center justify-center">
-                  <div className="w-20 h-20 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center">
+                  <div className="w-20 h-20 bg-primary rounded-full flex items-center justify-center">
                     <Play className="w-8 h-8 text-white ml-1" />
                   </div>
                 </div>
